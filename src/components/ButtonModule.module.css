@@ -1,0 +1,10 @@
+.btn {
+    background-color:#00ffff;
+    padding: 10px;
+    color: #fff;
+    border: 3px solid #0000ff;
+}
+
+.destaque {
+    border: 3px solid #ffa500;
+}
